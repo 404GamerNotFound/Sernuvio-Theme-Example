@@ -2,9 +2,18 @@
     "name": "Fjord",
     "description": "Ruhiges Petrol mit heller Seitenleiste, dunkel wie tiefes Wasser.",
     "author": "Sernuvio",
-    "version": "1.0.0",
+    "version": "2.0.0",
     "radius": 6,
     "font": "humanist",
+    "heading_font": "serif",
+    "font_size": 16,
+    "density": "normal",
+    "shadow": "none",
+    "borders": "normal",
+    "buttons": "pill",
+    "nav": "bar",
+    "pattern": "gradient",
+    "sidebar_width": 256,
     "light": {
         "primary": "#0f6b6f",
         "primary_hover": "#0b5356",
@@ -18,7 +27,11 @@
         "sidebar_text": "#36535a",
         "sidebar_strong": "#0c2f35",
         "sidebar_active": "#ffffff",
-        "sidebar_accent": "#c2532d"
+        "sidebar_accent": "#c2532d",
+        "primary_2": "#3f9c93",
+        "heading": "#0c2f35",
+        "topbar": "#ffffff",
+        "topbar_text": "#0c2f35"
     },
     "dark": {
         "primary": "#4fb8ae",
@@ -33,6 +46,10 @@
         "sidebar_text": "#9db6b4",
         "sidebar_strong": "#f1f7f6",
         "sidebar_active": "#16343b",
-        "sidebar_accent": "#f0946b"
+        "sidebar_accent": "#f0946b",
+        "primary_2": "#f0946b",
+        "heading": "#f1f7f6",
+        "topbar": "#0d2126",
+        "topbar_text": "#c3d6d4"
     }
 }
